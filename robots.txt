@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://miftah.miftahtools.workers.dev/sitemap.xml
